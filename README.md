@@ -2,6 +2,12 @@
 
 A machine learning web app that classifies fruit images as Fresh, Semi-Fresh, or Rotten.
 
+## App Preview
+
+![Fruit Freshness Prediction App](assets/app-prediction.png)
+
+The app displays the uploaded image, predicted freshness class, and model probabilities for all three classes.
+
 ## How it works
 
 - Extracts color, texture, and shape features from an uploaded image.
@@ -27,6 +33,7 @@ streamlit run app/streamlit_app.py
 ## Project structure
 
 - `app/` — Streamlit interface
+- `assets/` — App preview screenshot
 - `src/` — Feature extraction and prediction
 - `models/` — Trained model and feature names
 - `notebooks/` — Exploration, training, and prediction tests
