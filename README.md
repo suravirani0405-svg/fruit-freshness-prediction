@@ -37,3 +37,10 @@ streamlit run app/streamlit_app.py
 - `src/` — Feature extraction and prediction
 - `models/` — Trained model and feature names
 - `notebooks/` — Exploration, training, and prediction tests
+
+## Limitations
+
+- Predictions may be less reliable for images with poor lighting, cluttered backgrounds, or fruit types not represented in the training data.
+- The reported test scores come from an image-level split. I haven’t verified whether images of the same fruit specimen appear in both the training and test sets.
+- The app estimates visible freshness from a photo. It cannot detect internal spoilage or determine whether fruit is safe to eat.
+- The displayed probabilities are model estimates, not guarantees.
